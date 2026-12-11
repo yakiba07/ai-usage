@@ -1,1 +1,1 @@
-{"services":[{"five_hour_remaining_pct":null,"name":"Muse","reset_at":"2026-12-15T05:30:00+09:00","weekly_remaining_pct":80},{"five_hour_remaining_pct":null,"name":"Grok","reset_at":"2026-12-12T15:32:00+09:00","weekly_remaining_pct":20.4}],"updated_at":"2026-12-11T15:06:32+09:00"}
+{"services": [{"five_hour_remaining_pct": null, "name": "Muse", "reset_at": "2026-12-15T05:30:00+09:00", "weekly_remaining_pct": 79}, {"five_hour_remaining_pct": null, "name": "Grok", "reset_at": "2026-12-12T15:32:00+09:00", "weekly_remaining_pct": 1.3}], "updated_at": "2026-12-12T00:16:46+09:00"}
